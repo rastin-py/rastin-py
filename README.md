@@ -49,7 +49,7 @@ I build data-intensive and AI-powered software system!
 **Advanced NLP:** advanced RAG techniques such as reranking, hybrid search, query rewriting and retrieval evaluation
 
 ## 🤝 Let's connect
-I'm open to collaboration! Email me at **rastin.maleki.m@gmail.com** or message me on [Telegram](https://t.me/YOUR_USERNAME) for my resume or just to chat.
+I'm open to collaboration! Email me at **rastin.maleki.m@gmail.com** or message me on [Telegram](https://t.me/RastinMl) for my resume or just to chat.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rastin-maleki)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:rastin.maleki.m@gmail.com)
