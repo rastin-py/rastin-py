@@ -1,8 +1,6 @@
-# Hi, I'm Rastin Maleki 👋
+# Full Stack AI Software Developer
 
-**Full Stack AI Software Developer**
-
-I build backend systems and AI-powered products end to end, from ML models and APIs to the dashboards people actually use. 2+ years in startup environments, currently at **SeeNous**.
+I build data intensive and AI-powered software system!
 
 ## 💼 Expertise
 
