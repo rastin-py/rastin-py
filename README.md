@@ -1,6 +1,6 @@
 # Full Stack AI Software Developer
 
-I build data intensive and AI-powered software system!
+I build data-intensive and AI-powered software system!
 
 ## 💼 Expertise
 
